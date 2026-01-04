@@ -1,0 +1,39 @@
+body {
+    background: linear-gradient(135deg, #1a1a2e, #16213e);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.clock-container {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    /* The "Glass" effect */
+    padding: 2rem 4rem;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    text-align: center;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.37);
+}
+
+#clock {
+    font-size: 5rem;
+    font-weight: bold;
+    letter-spacing: 5px;
+}
+
+#ampm {
+    font-size: 1.5rem;
+    vertical-align: middle;
+    color: #00d2ff;
+}
+
+#date {
+    margin-top: 10px;
+    font-size: 1.2rem;
+    letter-spacing: 2px;
+    color: #aaa;
+}
